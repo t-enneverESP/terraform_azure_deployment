@@ -13,3 +13,6 @@ This deploys a Linux VM on Azure with its network, firewall rule and a storage a
 West Europe refused new resources on my subscription, so I used Spain Central.
 I was also not able to deploy standard B1s. They were not available to me and are retiring soon, so I chose Standard_B2ats_v2.
 Storage accounts must be globally unique, so change it if you run this code.
+
+
+![Resources deployed in Azure](in-azure.png)
